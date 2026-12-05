@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When do women stop using contraception? Evidence from Eswatini | Nhu Vo</title>
+<meta name="description" content="My master's thesis: a survival analysis of when, in a relationship, young women in Eswatini are most likely to stop using contraception.">
+<link rel="icon" type="image/png" href="../../assets/img/favicon.png">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>.download { display:inline-block; background:var(--accent); color:#fff; font-weight:600; padding:10px 20px; border-radius:999px; } .download:hover { background:var(--navy); text-decoration:none; }</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="name" href="../../">Nhu Vo</a>
+  <nav><a href="../../">About</a><a class="on" href="../../research/">Research</a><div class="dd"><a href="../../headlines/">Headlines ▾</a><div class="dd-menu"><div class="box"><div class="label">From Headline to Theme</div><a href="../../headlines/long-bond-selloff/">Why 30-year yields hit decade highs</a><a href="../../headlines/rate-hikes-explained/">How rate hikes cool inflation</a><a href="../../headlines/saudi-nuclear-deal/">Saudi Arabia's nuclear deal: three trades in one</a><a href="../../headlines/copper-tariff-spread/">Copper's tariff gauge: the COMEX-LME spread</a><a href="../../headlines/">All headlines →</a></div></div></div><a href="../../resume.pdf">Resume</a></nav>
+</div></header>
+
+<main><div class="wrap">
+  <p class="crumbs"><a href="../">Research</a> › Eswatini thesis</p>
+  <p class="kicker">Research · Public health · Survival analysis</p>
+  <h1>When in a relationship do women stop using contraception?</h1>
+  <p class="meta">Master’s thesis, Columbia University (Quantitative Methods in the Social Sciences), December 2024 · <a href="Nhu_Vo_Masters_Thesis_Eswatini.pdf">Download the thesis (PDF)</a></p>
+
+  <div class="callout">This was my master’s thesis, a school project. The data came from the DYCE study, provided by my advisor, Professor Abigail Greenleaf.</div>
+
+  <div class="stats">
+    <div><b>~6 years</b>into a relationship, when the risk of stopping peaked</div>
+    <div><b>321</b>young women surveyed every two weeks</div>
+    <div><b>78%</b>still using contraception at about 10 years</div>
+  </div>
+
+  <h2>The question</h2>
+  <p>Stopping contraception can lead to unintended pregnancies, a major issue for young women in sub-Saharan Africa. Research shows that relationships shape contraceptive use, but not <em>when</em> women tend to stop. I asked: at what point in a relationship are women most likely to stop?</p>
+
+  <h2>The data</h2>
+  <p>The DYnamics of Contraception in Eswatini (DYCE) study follows women aged 18 to 24, surveyed by phone every two weeks. Participants were recruited from a nationally representative HIV survey. I worked with the first 17 weeks of data.</p>
+
+  <h2>The method</h2>
+  <p>I used survival analysis in R (Kaplan-Meier curves and hazard functions), plus logistic regression. Survival analysis fits this question because it measures <em>when</em> something happens, and it still counts women who hadn’t stopped by the end of the study.</p>
+
+  <h2>What I found</h2>
+  <ul>
+    <li>Few women stop early in a relationship: 97% were still using contraception at about two years.</li>
+    <li>The risk rises in the middle of relationships and peaks at about six years.</li>
+    <li>By about ten years, 78% were still using contraception.</li>
+  </ul>
+
+  <h2>Why it matters for family planning programs</h2>
+  <p>Programs can time their support, such as counseling, continued access to contraception and education, to the points in a relationship when women are most likely to stop, especially in long-term relationships. The results were shared with Eswatini’s Ministry of Health.</p>
+
+  <p class="meta"><strong>Limits:</strong> only 17 weeks of data were available, and the study doesn’t capture contraceptive use before women joined, so estimates for long relationships are less precise.</p>
+
+  <p style="margin-top:28px"><a class="download" href="Nhu_Vo_Masters_Thesis_Eswatini.pdf">Read the full thesis (PDF) →</a></p>
+  <p class="next">Next in Research: <a href="../g7-bond-yields/">G7 bond yields in 2026: who moved most, and who moves together →</a></p>
+</div></main>
+
+<footer class="site"><div class="wrap">Nhu Vo · New York · <a href="https://github.com/nmvo2125">GitHub</a> · <a href="https://www.linkedin.com/in/nhumvo/">LinkedIn</a></div></footer>
+</body>
+</html>

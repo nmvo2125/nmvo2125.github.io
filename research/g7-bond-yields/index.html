@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G7 bond yields in 2026: who moved most, and who moves together | Nhu Vo</title>
+<meta name="description" content="A daily pipeline of G7 10-year government bond yields from official sources, with year-to-date changes and cross-country correlations.">
+<link rel="icon" type="image/png" href="../../assets/img/favicon.png">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="name" href="../../">Nhu Vo</a>
+  <nav><a href="../../">About</a><a class="on" href="../../research/">Research</a><div class="dd"><a href="../../headlines/">Headlines ▾</a><div class="dd-menu"><div class="box"><div class="label">From Headline to Theme</div><a href="../../headlines/long-bond-selloff/">Why 30-year yields hit decade highs</a><a href="../../headlines/rate-hikes-explained/">How rate hikes cool inflation</a><a href="../../headlines/saudi-nuclear-deal/">Saudi Arabia's nuclear deal: three trades in one</a><a href="../../headlines/copper-tariff-spread/">Copper's tariff gauge: the COMEX-LME spread</a><a href="../../headlines/">All headlines →</a></div></div></div><a href="../../resume.pdf">Resume</a></nav>
+</div></header>
+
+<main><div class="wrap">
+  <h1>G7 bond yields in 2026: who moved most, and who moves together</h1>
+  <p class="meta">December 4, 2026 · Data through December 3 (Germany December 4, United Kingdom December 2, France and Italy October) · <a href="notebook.html">Notebook</a> · <a href="g7_bond_yields.ipynb">Download .ipynb</a> · <a href="data/">Data</a></p>
+
+  <p class="lede">The 10-year government bond yield is what a country pays to borrow for a decade. It sets the floor for mortgage rates, company loans and how much investors expect from every other asset. So when it moves, everything else gets repriced.</p>
+
+  <p>This post builds a daily G7 bond yield pipeline from <strong>free, official sources only</strong>, so anyone can run it: collect each market, clean it, and report the level and the daily and year-to-date change in basis points (1 basis point = 0.01 percentage points). Then it uses the data to answer two questions about 2026.</p>
+
+  <h2>1. Borrowing got more expensive everywhere, but not equally</h2>
+  <figure>
+    <img src="ytd_change.png" alt="Bar chart of the change in 10-year government bond yields since December 31, 2025, in basis points: France +133 (through October), Italy +113 (through October), United States +90, United Kingdom +76, Japan +74, Canada +42, Germany +40.">
+    <figcaption>Change in the 10-year yield since December 31, 2025. France and Italy are monthly averages through October; the rest are daily closes.</figcaption>
+  </figure>
+  <p>Every G7 country's 10-year yield is higher than at the start of the year. In the U.S. it rose 90 basis points to 5.08%. Germany and Canada rose the least, about 40 basis points each. France and Italy rose the most (+133 and +113 basis points through October), and France now pays more than Italy to borrow for ten years. In January 2025 it was the other way around: 3.32% for France against 3.68% for Italy.</p>
+  <p>Japan's change looks moderate in basis points, but its starting point was low. Its 10-year yield went from 1.15% in January 2025 to 2.81% today, more than doubling in under two years.</p>
+
+  <div class="table-scroll">
+  <table>
+    <caption style="caption-side:bottom;text-align:left;font-size:13px;color:#555;padding-top:6px">Source: U.S. Treasury, Bank of Canada, Bank of England, Deutsche Bundesbank, Japan Ministry of Finance, European Central Bank. France and Italy: monthly, change is 1-month instead of 1-day.</caption>
+    <thead><tr><th>Country</th><th>As of</th><th>10Y yield</th><th>1-day change</th><th>YTD change</th></tr></thead>
+    <tbody>
+      <tr><td>United States</td><td>Dec 3</td><td>5.08%</td><td>+1 bp</td><td>+90 bp</td></tr>
+      <tr><td>United Kingdom</td><td>Dec 2</td><td>5.22%</td><td>&minus;1 bp</td><td>+76 bp</td></tr>
+      <tr><td>Japan</td><td>Dec 3</td><td>2.81%</td><td>+3 bp</td><td>+74 bp</td></tr>
+      <tr><td>Canada</td><td>Dec 3</td><td>3.84%</td><td>0 bp</td><td>+42 bp</td></tr>
+      <tr><td>Germany</td><td>Dec 4</td><td>3.29%</td><td>&minus;3 bp</td><td>+40 bp</td></tr>
+      <tr><td>France</td><td>Oct</td><td>4.89%</td><td>+45 bp (1-month)</td><td>+133 bp</td></tr>
+      <tr><td>Italy</td><td>Oct</td><td>4.68%</td><td>+32 bp (1-month)</td><td>+113 bp</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>2. Most of the year's rise came in one quarter</h2>
+  <figure>
+    <img src="levels.png" alt="Line chart of 10-year government bond yields from January 2025 to December 2026 for the United States, Canada, United Kingdom, Germany and Japan (daily) and France and Italy (monthly). All rise sharply from July to late September 2026, peak between late September and early October, and ease slightly after.">
+    <figcaption>10-year government bond yields, January 2025 to December 2026. Solid lines are daily; dashed lines are monthly.</figcaption>
+  </figure>
+  <p>From the end of June to the end of September 2026 the U.S. 10-year rose 85 basis points (4.44% to 5.29%), Germany 70, the UK 63, Canada 61 and Japan 37. All five daily series hit their 2026 high within ten days of each other, between September 28 (Germany) and October 8 (UK), and all have eased since. A move that is this large and this synchronized usually means a shared global driver rather than five separate national stories.</p>
+
+  <h2>3. Who moves with the U.S.?</h2>
+  <p>Yield <em>levels</em> trend together, so their correlations always look high. The honest test is whether the <em>daily changes</em> move together: when U.S. yields jump, do others jump the same day?</p>
+  <div class="table-scroll">
+  <table>
+    <thead><tr><th>Correlation of daily changes</th><th>U.S.</th><th>Canada</th><th>UK</th><th>Germany</th><th>Japan</th></tr></thead>
+    <tbody>
+      <tr><td>United States</td><td>1.00</td><td>0.81</td><td>0.58</td><td>0.24</td><td>0.20</td></tr>
+      <tr><td>Canada</td><td>0.81</td><td>1.00</td><td>0.62</td><td>0.32</td><td>0.20</td></tr>
+      <tr><td>United Kingdom</td><td>0.58</td><td>0.62</td><td>1.00</td><td>0.37</td><td>0.18</td></tr>
+      <tr><td>Germany</td><td>0.24</td><td>0.32</td><td>0.37</td><td>1.00</td><td>0.50</td></tr>
+      <tr><td>Japan</td><td>0.20</td><td>0.20</td><td>0.18</td><td>0.50</td><td>1.00</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Canada is almost a shadow of the U.S. (0.81), and the UK is in between (0.58). Germany and Japan barely move with the U.S. on the same day (0.24 and 0.20). Part of that is timing: Tokyo and Frankfurt close before New York, so U.S. news often reaches their yields a day later. Their correlation with each other (0.50) is higher than with anyone else, which fits that story. A natural next step is to repeat the test with a one-day lag.</p>
+
+  <div class="callout"><strong>Takeaway.</strong> In 2026 the rise in long-term borrowing costs was global and concentrated in one quarter, but day to day the G7 splits into a North American and UK block that trades with the U.S. and a Germany and Japan pair that reacts on its own clock.</div>
+
+  <h2>How the pipeline works</h2>
+  <ol>
+    <li><strong>Collect.</strong> One small function per source: the U.S. Treasury's daily yield curve CSV, the Bank of Canada's Valet API, the Bank of England's statistical database, the Bundesbank's SDMX API, Japan's Ministry of Finance JGB file (Shift-JIS encoded) and the ECB Data Portal for France and Italy, which have no free daily series.</li>
+    <li><strong>Clean.</strong> Parse each format into one date-indexed table; leave holidays as gaps instead of filling them; check that every series is fresh and within a sane range before anything is reported.</li>
+    <li><strong>Report.</strong> Level, 1-day and year-to-date change in basis points, then correlations of daily changes.</li>
+  </ol>
+  <p>The whole thing runs in under a minute with <code>pandas</code>, <code>requests</code> and <code>matplotlib</code>. <a href="notebook.html">Read the notebook</a> or <a href="g7_bond_yields.ipynb">download it</a> and run it yourself.</p>
+  <p class="meta">Limits: France and Italy are monthly, so their numbers end in October and are not directly comparable to the daily series. The UK series is the Bank of England's fitted par yield, not a single bond's price.</p>
+</div></main>
+
+<footer class="site"><div class="wrap">Nhu Vo · New York · <a href="https://github.com/nmvo2125">GitHub</a> · <a href="https://www.linkedin.com/in/nhumvo/">LinkedIn</a></div></footer>
+</body>
+</html>
